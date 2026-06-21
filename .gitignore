@@ -1,0 +1,14 @@
+# Ignore Icarus Verilog compiled executables
+simulation/*.vvp
+
+# Ignore GTKWave simulation dump files (These get very large)
+waveforms/*.vcd
+
+# Ignore OS-generated files (Windows/Mac)
+.DS_Store
+Thumbs.db
+
+# Ignore Python caches (since project is inside a Python parent folder)
+__pycache__/
+*.py[cod]
+*$py.class
